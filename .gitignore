@@ -1,0 +1,14 @@
+node_modules/
+bot_owner_contact.json
+.env
+.Env.local
+session/*.json
+fallback/.env
+fallback/data/
+fallback/session/
+fallback/temp/
+fallback/tmp/
+fallback/viewonce_stealth/
+fallback/viewonce_downloads/
+*.log
+.Env

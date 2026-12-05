@@ -1,0 +1,54 @@
+{
+  "name": "othuoma-bot",
+  "description": "OTHUOMA BOT standalone WhatsApp bot",
+  "stack": "heroku-26",
+  "keywords": [
+    "bot",
+    "whatsapp-bot",
+    "anime",
+    "botto",
+    "sila-md-v2",
+    "othuoma-bot"
+  ],
+  "website": "https://github.com/ilovekego/sila-md-v3#readme",
+  "repository": "https://github.com/ilovekego/sila-md-v3.git",
+  "logo": "https://files.catbox.moe/s5nuh3.jpg",
+  "success_url": "/",
+  "env": {
+    "DEV": {
+      "description": "Optional owner WhatsApp number(s), comma-separated, without + or spaces.",
+      "value": "",
+      "required": false
+    },
+    "BOTNAME": {
+      "description": "Name displayed by the WhatsApp bot.",
+      "value": "OTHUOMA BOT",
+      "required": false
+    },
+    "HEROKU_API": {
+      "description": "Put a Heroku api key here, will be required to update bot in your Dm",
+      "required": false
+    },
+    "SESSION": {
+      "description": "Paste your Session id here, as it is required for authenticationn.",
+      "required": true
+    },
+    "APP_NAME": {
+      "description": "Input your app name that you put above, Must be in small letters.",
+      "required": false
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    },
+    {
+      "url": "https://github.com/heroku/heroku-buildpack-activestorage-preview"
+    }
+  ],
+  "addons": [
+    {
+      "plan": "heroku-postgresql:essential-0"
+    }
+  ]
+}
